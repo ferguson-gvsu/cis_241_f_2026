@@ -1,13 +1,8 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include "array.h"
+#include "second.h"
 
-void PrintArray(int* p, int length){
-  printf("<");
-  for(int i = 0; i < length; i++){
-    printf("%d ", p[i]); // *(p + i)
-  }
-  printf(">\n"); 
-}
 
 int main(){
   int count = 4;
@@ -23,4 +18,5 @@ int main(){
   }
   // Change second item to 5
   free(arr);
+  Foo();
 }

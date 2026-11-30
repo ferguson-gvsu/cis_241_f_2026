@@ -1,13 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
-
-void PrintArray(int* p, int length){
-  printf("<");
-  for(int i = 0; i < length; i++){
-    printf("%d ", p[i]); // *(p+2)
-  }
-  printf(">\n");
-}
+#include "array.h"
 
 int main(){
   int count = 4;
