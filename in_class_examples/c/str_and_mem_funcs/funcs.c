@@ -16,8 +16,9 @@ int main(){
   PrintArray(a2, length);
 
   //memset(a1, 1, sizeof(int) * length);
-  //memcpy(a1 + 1, a1, sizeof(int) * length / 2);
-  //memmove(a1 + 1, a1, sizeof(int) * length / 2);
+  //memcpy(a1 + 1, a1, sizeof(int) * (length - 1));
+  memmove(a1 + 1, a1, sizeof(int) * (length - 1));
+  memmove(a2, a1, sizeof(int) * length / 2);
   
   printf("\n\nAfter:\n");
   PrintArray(a1, length);
